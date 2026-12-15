@@ -222,7 +222,7 @@ export function DevEditor({
   onApplyTypography,
   onSaveTypography,
 }: DevEditorProps) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(true);
   const [view, setView] = useState<EditorView>("content");
   const [workspaceWide,setWorkspaceWide]=useState(true);
   const [authHelpOpen,setAuthHelpOpen]=useState(false);

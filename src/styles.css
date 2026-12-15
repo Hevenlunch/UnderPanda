@@ -68,7 +68,7 @@ html {
 
 body {
   margin: 0;
-  min-width: 320px;
+  min-width: min(100%, 320px);
   color: var(--ink);
   background:
     radial-gradient(circle at 7% 4%, rgba(63, 130, 144, 0.12), transparent 32rem),
@@ -1172,6 +1172,7 @@ a {
 }
 
 .route-draw-path {
+  opacity: 0;
   fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -1276,9 +1277,20 @@ a {
   text-align: left;
 }
 
-.city-card:nth-child(2),
-.city-card:nth-child(5) {
-  margin-top: 34px;
+@media (min-width: 901px) {
+  .city-grid {
+    grid-auto-rows: 1fr;
+  }
+
+  .city-card {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+  }
+
+  .city-card img {
+    position: absolute;
+    inset: 0;
+  }
 }
 
 .city-card img {
@@ -2756,9 +2768,13 @@ a {
   position: fixed;
   inset: 0;
   z-index: 120;
-  display: block;
+  display: none;
   overflow: hidden;
 }
+
+/* Cover the prerendered page until the original GSAP timeline takes over. */
+.waiting-opening .site-opening { display:block; }
+.waiting-opening .site-opening__inner { visibility:hidden; }
 
 .site-opening__curtain {
   position: absolute;
@@ -3068,10 +3084,6 @@ a {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .city-card:nth-child(2),
-  .city-card:nth-child(5) {
-    margin-top: 0;
-  }
 }
 
 @media (max-width: 640px) {

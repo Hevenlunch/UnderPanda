@@ -18,14 +18,18 @@ const emptyStats: CommunityStatsData = {
 };
 
 export function CommunityStats({ visible }: CommunityStatsProps) {
-  const [stats, setStats] = useState<CommunityStatsData>(() => cachedStats() ?? emptyStats);
+  const preview = import.meta.env.MODE === "staging";
+  const [stats, setStats] = useState<CommunityStatsData>(emptyStats);
   const [selected, setSelected] = useState<number | null>(null);
   const [confirmed, setConfirmed] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
 
   useEffect(() => {
+    if (preview || !visible) return;
     let active = true;
+    const cached = cachedStats();
+    if (cached) setStats(cached);
     loadCommunityStats()
       .then((next) => {
         if (!active) return;
@@ -37,10 +41,14 @@ export function CommunityStats({ visible }: CommunityStatsProps) {
     return () => {
       active = false;
     };
-  }, []);
+  }, [preview, visible]);
 
   const submit = async () => {
     if (selected === null || confirmed || submitting) return;
+    if (preview) {
+      setConfirmed(true);
+      return;
+    }
     setSubmitting(true);
     setSubmitError("");
     try {
@@ -60,8 +68,8 @@ export function CommunityStats({ visible }: CommunityStatsProps) {
     <div className={`community-stats section-shell${confirmed ? " is-confirmed" : ""}`}>
       <div className="community-views">
         <small>VISITS</small>
-        <strong>{formatViews(stats.views)}</strong>
-        <span>浏览量</span>
+        <strong>{preview ? "—" : formatViews(stats.views)}</strong>
+        <span>{preview ? "预览不计数" : "浏览量"}</span>
       </div>
 
       <i className="community-divider" aria-hidden="true" />
@@ -74,7 +82,7 @@ export function CommunityStats({ visible }: CommunityStatsProps) {
 
         {confirmed ? (
           <strong className="community-average">
-            平均评分：{stats.average !== null ? stats.average.toFixed(1) : "--"}
+            {preview ? "预览评分不会提交" : "平均评分：" + (stats.average !== null ? stats.average.toFixed(1) : "--")}
           </strong>
         ) : (
           <>

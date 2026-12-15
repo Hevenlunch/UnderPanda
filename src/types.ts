@@ -55,6 +55,7 @@ export interface HobbyItem {
   photos?: string[];
   passwordLockEnabled?: boolean;
   password?: string;
+  privateId?: string;
 }
 
 export type CityRatingKey =
@@ -175,6 +176,7 @@ export interface TravelRouteStyle {
 }
 
 export interface ImageMeta {
+  thumbnail?: string;
   width: number;
   height: number;
 }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 960" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+    <path id="s" d="M0 0C0 129 104 121 104 238S-35 389-35 497 76 670 76 752 0 831 0 960"/>
+  </defs>
+  <g stroke="#4d8c93" stroke-width="1.1" opacity=".24">
+    <use href="#s" transform="translate(-17) scale(1.00 1)"/>
+    <use href="#s" transform="translate(-4) scale(1.04 1)"/>
+    <use href="#s" transform="translate(9) scale(1.08 1)"/>
+    <use href="#s" transform="translate(22) scale(1.12 1)"/>
+    <use href="#s" transform="translate(35) scale(1.16 1)"/>
+    <use href="#s" transform="translate(48) scale(1.20 1)"/>
+    <use href="#s" transform="translate(61) scale(1.24 1)"/>
+    <use href="#s" transform="translate(74) scale(1.28 1)"/>
+    <use href="#s" transform="translate(87) scale(1.32 1)"/>
+  </g>
+  <path d="M0 0C0 129 104 121 104 238S-35 389-35 497 76 670 76 752 0 831 0 960Z" fill="#4d8c93" opacity=".09"/>
+</svg>

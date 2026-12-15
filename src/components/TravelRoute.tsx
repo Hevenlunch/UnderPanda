@@ -1,9 +1,11 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
-import { gsap } from "../motion/gsap";
+import { nearbyMotion } from "../motion/nearbyMotion";
 import type { CityItem, TravelRouteStyle } from "../types";
 
 interface TravelRouteProps {
   cities: CityItem[];
+  current?: number;
+  visited?: string[];
   onOpen: (city: CityItem) => void;
   routeStyle: TravelRouteStyle;
 }
@@ -36,7 +38,7 @@ function buildPath(points: RoutePoint[], columns: number, width: number) {
   return path.trim();
 }
 
-export function TravelRoute({ cities, onOpen, routeStyle }: TravelRouteProps) {
+export function TravelRoute({ cities, onOpen, routeStyle, current, visited }: TravelRouteProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const nodeRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const drawPathRef = useRef<SVGPathElement>(null);
@@ -72,10 +74,9 @@ export function TravelRoute({ cities, onOpen, routeStyle }: TravelRouteProps) {
         nodeRefs.current.slice(0, cities.length).map((node) => {
           const dot = node?.querySelector<HTMLElement>(".route-dot");
           if (!node || !dot) return { x: 0, y: 0 };
-          const dotRect = dot.getBoundingClientRect();
           return {
-            x: dotRect.left - containerRect.left + dotRect.width / 2,
-            y: dotRect.top - containerRect.top + dotRect.height / 2,
+            x: node.offsetLeft + node.offsetWidth / 2,
+            y: node.offsetTop + dot.offsetTop + dot.offsetHeight / 2,
           };
         }),
       );
@@ -84,13 +85,13 @@ export function TravelRoute({ cities, onOpen, routeStyle }: TravelRouteProps) {
     const frame = window.requestAnimationFrame(measure);
     const observer = new ResizeObserver(measure);
     observer.observe(container);
-    window.addEventListener("resize", measure);
+
     return () => {
       window.cancelAnimationFrame(frame);
       observer.disconnect();
-      window.removeEventListener("resize", measure);
+
     };
-  }, [cities.length, columns]);
+  }, [cities.length, columns, rowHeight, activeStyle]);
 
   const path = useMemo(
     () => buildPath(points, columns, width),
@@ -107,63 +108,63 @@ export function TravelRoute({ cities, onOpen, routeStyle }: TravelRouteProps) {
       .slice(0, cities.length)
       .filter((node): node is HTMLButtonElement => node !== null);
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      gsap.set(visiblePath, { opacity: 1 });
-      gsap.set(drawPath, { opacity: 0 });
+    if (window.matchMedia("(prefers-reduced-motion: reduce), (max-width: 900px), (pointer: coarse)").matches) {
       return;
     }
 
     const length = drawPath.getTotalLength();
     if (!Number.isFinite(length) || length <= 0) return;
 
-    const context = gsap.context(() => {
-      gsap.set(visiblePath, { opacity: 0 });
-      gsap.set(drawPath, { opacity: 1 });
-      gsap.set(drawPath, {
-        strokeDasharray: length,
-        strokeDashoffset: length,
-      });
+    return nearbyMotion(container, ({ gsap }) => {
+      const context = gsap.context(() => {
+        gsap.set(visiblePath, { opacity: 0 });
+        gsap.set(drawPath, { opacity: 1 });
+        gsap.set(drawPath, {
+          strokeDasharray: length,
+          strokeDashoffset: length,
+        });
 
-      const timeline = gsap.timeline({
-        scrollTrigger: {
-          trigger: container,
-          start: "top 80%",
-          once: true,
-        },
-      });
-
-      timeline
-        .to(drawPath, {
-          strokeDashoffset: 0,
-          duration: 1.45,
-          ease: "power2.inOut",
-        })
-        .set(visiblePath, { opacity: 1 })
-        .set(drawPath, { opacity: 0 });
-
-      if (nodes.length > 0) {
-        timeline.fromTo(
-          nodes,
-          {
-            scale: 0.86,
-            scaleY: 0.84,
-            y: 18,
-            transformOrigin: "50% 100%",
+        const timeline = gsap.timeline({
+          scrollTrigger: {
+            trigger: container,
+            start: "top 80%",
+            once: true,
           },
-          {
-            scale: 1,
-            scaleY: 1,
-            y: 0,
-            duration: 0.78,
-            ease: "power3.out",
-            stagger: 0.09,
-          },
-          0.34,
-        );
-      }
-    }, container);
+        });
 
-    return () => context.revert();
+        timeline
+          .to(drawPath, {
+            strokeDashoffset: 0,
+            duration: 1.45,
+            ease: "power2.inOut",
+          })
+          .set(visiblePath, { opacity: 1 })
+          .set(drawPath, { opacity: 0 });
+
+        if (nodes.length > 0) {
+          timeline.fromTo(
+            nodes,
+            {
+              scale: 0.86,
+              scaleY: 0.84,
+              y: 18,
+              transformOrigin: "50% 100%",
+            },
+            {
+              scale: 1,
+              scaleY: 1,
+              y: 0,
+              duration: 0.78,
+              ease: "power3.out",
+              stagger: 0.09,
+            },
+            0.34,
+          );
+        }
+      }, container);
+
+      return () => context.revert();
+    });
   }, [cities.length, path]);
 
   return (
@@ -191,7 +192,8 @@ export function TravelRoute({ cities, onOpen, routeStyle }: TravelRouteProps) {
           const column = row % 2 === 0 ? positionInRow + 1 : columns - positionInRow;
           return (
             <button
-              className="route-node"
+              className={"route-node"+(visited?.includes(city.id)?" visited":"")}
+              aria-current={current === index ? "step" : undefined}
               key={city.id}
               ref={(node) => {
                 nodeRefs.current[index] = node;

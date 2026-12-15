@@ -6,7 +6,7 @@ import {
   useState,
   type CSSProperties,
 } from "react";
-import { gsap } from "../motion/gsap";
+import { nearbyMotion } from "../motion/nearbyMotion";
 
 export interface PhotoGalleryItem {
   id: string;
@@ -185,7 +185,6 @@ export function PhotoGallery({
   const containerRef = useRef<HTMLDivElement>(null);
   const [containerWidth, setContainerWidth] = useState(0);
   const [scrollTop, setScrollTop] = useState(0);
-  const [scrollViewportHeight, setScrollViewportHeight] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -207,17 +206,6 @@ export function PhotoGallery({
     setScrollTop(0);
   }, [items, variant, maxVisibleRows]);
 
-  useLayoutEffect(() => {
-    const element = scrollRef.current;
-    if (!element) return;
-    const update = () => setScrollViewportHeight(element.clientHeight);
-    update();
-    const observer = new ResizeObserver(update);
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, [items.length, maxVisibleRows]);
-
-
   const rows = useMemo(
     () => layoutPhotos(items, imageMeta, containerWidth, variant, drawerColumns),
     [containerWidth, drawerColumns, imageMeta, items, variant],
@@ -231,13 +219,14 @@ export function PhotoGallery({
     });
   }, [rows]);
 
-  const scrollable =
+  const bounded =
     variant === "page" &&
     typeof maxVisibleRows === "number" &&
-    rows.length > maxVisibleRows;
+    rows.length > 1;
+  const scrollable = bounded && rows.length > maxVisibleRows;
 
   const totalHeight = rowMetrics.length
-    ? rowMetrics[rowMetrics.length - 1].bottom + rowMetrics[rowMetrics.length - 1].row.gap
+    ? rowMetrics[rowMetrics.length - 1].bottom
     : 0;
 
   const maxScrollHeight = useMemo(() => {
@@ -254,12 +243,12 @@ export function PhotoGallery({
 
   const visibleRowMetrics = useMemo(() => {
     if (!scrollable) return rowMetrics;
-    const viewportHeight = scrollViewportHeight || maxScrollHeight;
+    const viewportHeight = maxScrollHeight;
     const buffer = Math.max(240, averageRowHeight * 1.25);
     return rowMetrics.filter(
       (metric) => metric.bottom >= scrollTop - buffer && metric.top <= scrollTop + viewportHeight + buffer,
     );
-  }, [averageRowHeight, maxScrollHeight, rowMetrics, scrollable, scrollTop, scrollViewportHeight]);
+  }, [averageRowHeight, maxScrollHeight, rowMetrics, scrollable, scrollTop]);
 
 
   useLayoutEffect(() => {
@@ -271,33 +260,34 @@ export function PhotoGallery({
 
     if (
       window.matchMedia(
-        "(prefers-reduced-motion: reduce), (max-width: 768px), (pointer: coarse)",
+        "(prefers-reduced-motion: reduce), (max-width: 900px), (pointer: coarse)",
       ).matches
     ) {
-      gsap.set(cards, { clearProps: "transform,opacity,visibility" });
       return;
     }
 
-    const context = gsap.context(() => {
-      gsap.fromTo(
-        cards,
-        { autoAlpha: 0, y: 22 },
-        {
-          autoAlpha: 1,
-          y: 0,
-          duration: 0.45,
-          ease: "power2.out",
-          stagger: 0.045,
-          scrollTrigger: {
-            trigger: container,
-            start: "top 88%",
-            once: true,
+    return nearbyMotion(container, ({ gsap }) => {
+      const context = gsap.context(() => {
+        gsap.fromTo(
+          cards,
+          { autoAlpha: 0, y: 22 },
+          {
+            autoAlpha: 1,
+            y: 0,
+            duration: 0.45,
+            ease: "power2.out",
+            stagger: 0.045,
+            scrollTrigger: {
+              trigger: container,
+              start: "top 88%",
+              once: true,
+            },
           },
-        },
-      );
-    }, container);
+        );
+      }, container);
 
-    return () => context.revert();
+      return () => context.revert();
+    });
   }, [containerWidth, items, scrollable, variant]);
 
   const renderRow = ({ row, index: rowIndex, top }: RowMetric) => (
@@ -319,8 +309,9 @@ export function PhotoGallery({
           onClick={() => onOpen(index)}
         >
           <img
+            data-full-photo={photo.id}
             src={photo.image}
-            alt={photo.title ?? "照片"}
+            alt={showOverlay ? "" : photo.title ?? "照片"}
             loading="lazy"
             decoding="async"
             draggable={false}
@@ -341,19 +332,19 @@ export function PhotoGallery({
 
   return (
     <div
-      className={`photo-grid${variant === "drawer" ? " photo-grid-drawer" : ""}${scrollable ? " photo-grid-scroll" : ""}`}
+      className={`photo-grid${variant === "drawer" ? " photo-grid-drawer" : ""}${bounded ? " photo-grid-scroll" : ""}`}
       ref={containerRef}
     >
-      {scrollable ? (
+      {bounded ? (
         <div
           className="photo-scroll"
           ref={scrollRef}
-          style={{ maxHeight: `${maxScrollHeight}px` }}
-          onScroll={(event) => setScrollTop(event.currentTarget.scrollTop)}
+          style={{ maxHeight: `min(${maxScrollHeight}px, max(400px, 100svh - 160px))` }}
+          onScroll={scrollable ? (event) => setScrollTop(Math.floor(event.currentTarget.scrollTop / 128) * 128) : undefined}
           tabIndex={0}
           aria-label="照片区域，可滚动查看更多"
         >
-          <div className="photo-scroll-inner" style={{ height: `${totalHeight}px` }}>
+          <div className="photo-scroll-inner" style={scrollable ? { height: `${totalHeight}px` } : undefined}>
             {visibleRowMetrics.map(renderRow)}
           </div>
         </div>

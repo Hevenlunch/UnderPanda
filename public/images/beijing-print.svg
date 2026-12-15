@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880">
+<title>北京 · 城楼剪影插画</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#596f80"/><stop offset=".53" stop-color="#e7be94"/><stop offset="1" stop-color="#9b5a46"/></linearGradient><pattern id="rail" width="24" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0h4v36M0 11h24v4H0z" fill="#384755"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0h720v880H0z"/><circle cx="468" cy="289" r="136" fill="#ffe3ad"/>
+<g fill="#485867" opacity=".6"><path d="M0 460 99 434 148 448 230 410 437 462 620 420 720 444v330H0"/><path d="M0 478 157 453 292 509 513 454 620 480 720 452v218H0"/></g>
+<g fill="#25363e">
+<path d="M90 345Q196 352 311 262L327 249 332 233 337 249 353 262Q468 352 574 345L547 362H117Z"/>
+<path d="M167 355h330v122H167z" fill="#944633"/>
+<path d="M65 408Q165 416 216 367h232Q499 416 599 408l-22 18H87Z"/>
+<path d="M46 486Q150 494 200 440h264Q514 494 618 486l-26 20H72Z"/>
+<path d="M133 503h398v75H133z" fill="#753f34"/>
+<path d="M0 563H720V880H0z"/>
+<path d="M144 505h376v48H144z" fill="url(#rail)"/>
+</g><path d="M0 536h720v29H0z" fill="url(#rail)"/>
+<path d="M0 570H720M157 365h349M120 428h443M98 509h464" stroke="#e5bb85" stroke-width="3"/>
+<g stroke="#36454a" stroke-width="3" fill="none"><path d="M137 203q12-1 18 8 5-13 18-14M198 180q9-1 14 6 5-11 14-11M115 249q12 0 20 9 4-14 19-14"/></g></svg>

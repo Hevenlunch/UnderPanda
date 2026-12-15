@@ -1,13 +1,14 @@
 {
   "name": "personal-life-site",
   "private": true,
-  "version": "2.0.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "build:preview": "tsc --noEmit && vite build --mode staging",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test:workspace": "node --experimental-strip-types --test tests/workspaceItems.test.mjs tests/visualSettings.test.mjs tests/cityRatings.test.mjs",
+    "test:workspace": "node --experimental-strip-types --test tests/workspaceItems.test.mjs tests/visualSettings.test.mjs tests/cityRatings.test.mjs tests/railLayout.test.mjs tests/preview.test.mjs",
     "test:visual-settings": "node --experimental-strip-types --test tests/visualSettings.test.mjs tests/cityRatings.test.mjs",
     "test:city-ratings": "node --experimental-strip-types --test tests/cityRatings.test.mjs"
   },
@@ -21,6 +22,7 @@
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^5.0.4",
+    "sharp": "0.34.5",
     "typescript": "~5.9.3",
     "vite": "^7.1.7"
   }

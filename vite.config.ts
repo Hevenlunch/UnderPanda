@@ -1,4 +1,6 @@
 import { defineConfig, type Plugin } from "vite";
+import { previewContent } from "./build/previewContent";
+import { responsiveImages } from "./build/responsiveImages";
 import react from "@vitejs/plugin-react";
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
@@ -97,6 +99,12 @@ function devContentEditor(): Plugin {
   };
 }
 
-export default defineConfig({
-  plugins: [react(), devContentEditor()],
+export default defineConfig(({mode, command}) => {
+  const staging = mode === "staging";
+  const preview = command === "build" ? previewContent(staging) : null;
+  return {
+    publicDir: preview ? false : "public",
+    build: staging ? {outDir:"backups/preview-v3/dist"} : {},
+    plugins: [preview?.pack, preview?.source(), react(), responsiveImages(preview?.source, mode), devContentEditor()],
+  };
 });

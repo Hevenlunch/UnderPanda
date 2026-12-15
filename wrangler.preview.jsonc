@@ -2,8 +2,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "underpanda-preview",
   "compatibility_date": "2026-09-14",
+  "main": "./build/preview-worker.js",
   "assets": {
-    "directory": "./dist",
+    "directory": "./backups/preview-v3/dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/_album/*", "/_vault/*"],
     "not_found_handling": "single-page-application"
   },
   "routes": [
