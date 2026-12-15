@@ -81,8 +81,8 @@
     "name": "垫底熊猫",
     "englishName": "UNDER PANDA",
     "eyebrow": "摄影 · 旅行 · 认真生活",
-    "title": "你好，我是垫底熊猫。",
-    "intro": "在青岛研究钢结构，也会在和朋友去吃饭的路上，停下来拍一张晚霞。",
+    "title": "HELLO，我是垫底熊猫。",
+    "intro": "All work and no play, makes\nJack a dull boy.",
     "location": "青岛 · 中国",
     "avatar": "/images/avatar.svg",
     "heroImage": "/images/hero-harbor.webp",
@@ -215,16 +215,6 @@
       "tall": false
     },
     {
-      "id": "travel-window",
-      "title": "车窗之外",
-      "category": "旅行",
-      "image": "/images/photo-travel.svg",
-      "visible": false,
-      "caption": "目的地还没到，沿途已经开始发生故事。",
-      "note": "关于出发的记录。",
-      "tall": true
-    },
-    {
       "id": "daily-detail",
       "title": "日常细节",
       "category": "日常",
@@ -268,13 +258,13 @@
       "title": "摄影",
       "summary": "用照片保存光线、城市和情绪。",
       "detail": "喜欢风景、城市和日常记录。比起追求器材参数，更在意照片有没有留下当时的感觉。",
-      "image": "/images/uploads/1789390872929-retouch_2025080422571468.webp",
+      "image": "/images/uploads/1789390543229-retouch_2025080422571468.webp",
       "paragraphs": [
         ""
       ],
       "photos": [
         "/images/uploads/1789220033282-photo.webp",
-        "/images/uploads/1789220104717-IMG_20250101_000125.webp"
+        "/images/uploads/1789219213499-IMG_20250101_000125.webp"
       ]
     },
     {
@@ -300,23 +290,10 @@
       "id": "dance",
       "title": "关于我",
       "summary": "可以看到各种各样的我",
-      "detail": "喜欢自拍，可以看到各种各样的我",
+      "detail": "",
       "image": "/images/uploads/1792148105080-IMG_20240922_174041.webp",
       "passwordLockEnabled": true,
-      "password": "wang",
-      "photos": [
-        "/images/uploads/1792148570804-mmexport1754496296558.webp",
-        "/images/uploads/1792148620435-IMG_20250805_164001.webp",
-        "/images/uploads/1792148627237-IMG_20250720_211943.webp",
-        "/images/uploads/1792148631249-retouch_2025062114351261.webp",
-        "/images/uploads/1792148636500-retouch_2025060221070839.webp",
-        "/images/uploads/1792148640834-IMG_20250613_143759.webp",
-        "/images/uploads/1792148644917-IMG_20250621_130647.webp",
-        "/images/uploads/1792148649166-retouch_2025041321292614.webp",
-        "/images/uploads/1792148654991-IMG_20211231_234238.webp",
-        "/images/uploads/1792148659485-IMG_20220530_190838.webp",
-        "/images/uploads/1792148665185-mmexport1729837226654.webp"
-      ]
+      "privateId": "2c371c2ada73a02e"
     },
     {
       "id": "editing",
@@ -374,14 +351,14 @@
       "name": "上海",
       "date": "在上海，看见一座城市的两面",
       "note": "高楼之间也有细小的生活缝隙，适合慢慢走、慢慢看。",
-      "image": "/images/uploads/1789291070385-IMG_20250805_191603.webp",
+      "image": "/images/uploads/1789218357516-IMG_20250805_191603.webp",
       "photos": [
         "/images/uploads/1789390506867-IMG_20250804_184223.webp",
         "/images/uploads/1789390515936-IMG_20250805_104450.webp",
         "/images/uploads/1789390510784-IMG_20250805_101611.webp",
         "/images/uploads/1789390520231-IMG_20250805_145812.webp",
         "/images/uploads/1789390524547-IMG_20250805_150254.webp",
-        "/images/uploads/1789390528443-IMG_20250805_164544.webp",
+        "/images/uploads/1789388364286-IMG_20250805_164544.webp",
         "/images/uploads/1789390543229-retouch_2025080422571468.webp",
         "/images/uploads/1789390535744-IMG_20250805_191603.webp",
         "/images/uploads/1789390532037-IMG_20250805_173526.webp",
@@ -473,7 +450,7 @@
         "/images/uploads/1789450390758-IMG_20260212_185619_521049230862680.webp",
         "/images/uploads/1789450396144-IMG_20260212_162234_1_521049219370492.webp",
         "/images/uploads/1789450402642-IMG_20260212_113437_521049205019451.webp",
-        "/images/uploads/1789450407585-IMG_20260212_115032_edit_332002128824339_521049213026221.webp",
+        "/images/uploads/1789450483469-IMG_20260212_115032_edit_332002128824339_521049213026221.webp",
         "/images/uploads/1789450412341-IMG_20260213_211857.webp",
         "/images/uploads/1789450425114-IMG_20260213_212433.webp",
         "/images/uploads/1789450432223-IMG_20260214_115925.webp"
@@ -559,7 +536,7 @@
       "image": "/images/uploads/1791219379222-IMG_20261004_173057.webp",
       "paragraphs": [],
       "photos": [
-        "/images/uploads/1791219544045-IMG_20261002_155316_8929819503323.webp",
+        "/images/uploads/1791219852716-IMG_20261002_155316_8929819503323.webp",
         "/images/uploads/1791219491350-retouch_2026100509023639.webp",
         "/images/uploads/1791219539567-file_0000000092a48230ad87132487fef39c.webp",
         "/images/uploads/1791219549241-IMG_20261002_175325.webp",
@@ -605,9 +582,9 @@
   ],
   "work": {
     "kicker": "WHAT I DO / 我在做什么",
-    "heading": "钢结构与镜头之间",
+    "heading": "写论文|找工作|研究好玩的东西",
     "text": "我目前从事土木工程与钢结构方向的学习和研究，关注结构材料、试验分析和工程问题。它让我习惯把复杂的问题拆开、把模糊的判断变得具体。",
-    "note": "闲下来，我喜欢带着相机出去走走。"
+    "note": "闲下来，我喜欢背着小包出去走走，去呼吸呼吸新鲜空气。"
   },
   "contact": {
     "kicker": "CONTACT / 联系我",
@@ -616,8 +593,8 @@
     "links": [
       {
         "label": "邮箱",
-        "value": "2044927177@qq.com",
-        "href": "mailto:2044927177@qq.com"
+        "value": "Smrainy@outlook.com",
+        "href": "mailto:Smrainy@outlook.com"
       },
       {
         "label": "GitHub",
@@ -884,65 +861,77 @@
     }
   },
   "imageMeta": {
-    "/images/beijing-print.svg": {
-      "width": 720,
-      "height": 880
+    "/images/hero-harbor.webp": {
+      "width": 2200,
+      "height": 1238
     },
     "/images/hero-harbor-small.webp": {
       "width": 1200,
       "height": 675
     },
-    "/images/hero-harbor.webp": {
-      "width": 2200,
-      "height": 1238
-    },
     "/images/uploads/1789218357516-IMG_20250805_191603.webp": {
       "width": 2200,
-      "height": 1650
+      "height": 1650,
+      "thumbnail": "/assets/mosaic/a7e2fabcc0f83915.webp"
     },
     "/images/uploads/1789218556684-IMG_20250605_182217_1.webp": {
       "width": 1650,
-      "height": 2200
+      "height": 2200,
+      "thumbnail": "/assets/mosaic/1cc38caa3010c56f.webp"
     },
     "/images/uploads/1789219213499-IMG_20250101_000125.webp": {
       "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1789220033282-photo.webp": {
-      "width": 2200,
-      "height": 1238
-    },
-    "/images/uploads/1789220104717-IMG_20250101_000125.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1789291070385-IMG_20250805_191603.webp": {
-      "width": 2200,
-      "height": 1650
+      "height": 2200,
+      "thumbnail": "/assets/mosaic/0b9e34ef368c7eab.webp"
     },
     "/images/uploads/1789385638366-mmexport1734341292126.jpg": {
       "width": 1120,
       "height": 1494
     },
+    "/images/uploads/1789451848788-photo.webp": {
+      "width": 2200,
+      "height": 1650,
+      "thumbnail": "/assets/mosaic/aff2689b37cdd750.webp"
+    },
     "/images/uploads/1789388222055-mmexport1744516305282.webp": {
       "width": 2200,
-      "height": 1467
+      "height": 1467,
+      "thumbnail": "/assets/mosaic/e80f4c820f7cc16c.webp"
     },
     "/images/uploads/1789388364286-IMG_20250805_164544.webp": {
       "width": 1650,
-      "height": 2200
+      "height": 2200,
+      "thumbnail": "/assets/mosaic/4072dcaf0823a0d8.webp"
     },
     "/images/uploads/1789388395437-IMG_20250821_181302.webp": {
       "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1789389752043-IMG_20250718_184150.webp": {
-      "width": 1650,
-      "height": 2200
+      "height": 1650,
+      "thumbnail": "/assets/mosaic/3bb02efdeaed4605.webp"
     },
     "/images/uploads/1789389841274-mmexport1731684638689.webp": {
       "width": 2200,
-      "height": 1467
+      "height": 1467,
+      "thumbnail": "/assets/mosaic/237c633955ad93d4.webp"
+    },
+    "/images/uploads/1789389752043-IMG_20250718_184150.webp": {
+      "width": 1650,
+      "height": 2200,
+      "thumbnail": "/assets/mosaic/6822655d1c514d31.webp"
+    },
+    "/images/uploads/1789450164392-IMG_20260912_180507.webp": {
+      "width": 1650,
+      "height": 2200,
+      "thumbnail": "/assets/mosaic/44520adb3c3da9c9.webp"
+    },
+    "/images/uploads/1789452000908-photo.webp": {
+      "width": 2200,
+      "height": 1650,
+      "thumbnail": "/assets/mosaic/772e0fd4906d1296.webp"
+    },
+    "/images/uploads/1791219852716-IMG_20261002_155316_8929819503323.webp": {
+      "width": 2200,
+      "height": 1650,
+      "thumbnail": "/assets/mosaic/715deda735c6b2da.webp"
     },
     "/images/uploads/1789389973559-IMG_20241001_154217.webp": {
       "width": 2200,
@@ -976,11 +965,11 @@
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789390510784-IMG_20250805_101611.webp": {
+    "/images/uploads/1789390515936-IMG_20250805_104450.webp": {
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789390515936-IMG_20250805_104450.webp": {
+    "/images/uploads/1789390510784-IMG_20250805_101611.webp": {
       "width": 1650,
       "height": 2200
     },
@@ -992,11 +981,7 @@
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789390528443-IMG_20250805_164544.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1789390532037-IMG_20250805_173526.webp": {
+    "/images/uploads/1789390543229-retouch_2025080422571468.webp": {
       "width": 1650,
       "height": 2200
     },
@@ -1004,20 +989,100 @@
       "width": 2200,
       "height": 1650
     },
+    "/images/uploads/1789390532037-IMG_20250805_173526.webp": {
+      "width": 1650,
+      "height": 2200
+    },
     "/images/uploads/1789390539806-IMG_20250805_195024.webp": {
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1789390543229-retouch_2025080422571468.webp": {
+    "/images/uploads/1793169511841-IMG_20261026_165811.webp": {
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789390872929-retouch_2025080422571468.webp": {
+    "/images/uploads/1793169363620-IMG_20261024_195843.webp": {
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789450164392-IMG_20260912_180507.webp": {
+    "/images/uploads/1793169421135-retouch_2026102708380793.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1793169436888-file_000000005d5081f881eddf37bc04ca92.webp": {
+      "width": 1086,
+      "height": 1448
+    },
+    "/images/uploads/1793169460907-IMG_20261024_175214.webp": {
       "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169441730-IMG_20261025_154014.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169446532-file_00000000ec4081fdba381bd29fc4632b.webp": {
+      "width": 1086,
+      "height": 1448
+    },
+    "/images/uploads/1793169425713-IMG_20261027_110632.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169431254-IMG_20261026_142008.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169403066-IMG_20261024_163719.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1793169371767-IMG_20261024_162052.webp": {
+      "width": 2200,
+      "height": 975
+    },
+    "/images/uploads/1793169367798-IMG_20261025_173832.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169416865-file_00000000b1a081fdbb7f79325eee19b5.webp": {
+      "width": 1448,
+      "height": 1086
+    },
+    "/images/uploads/1793169375794-IMG_20261024_195940.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1793169451145-IMG_20261024_194719.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169455840-Collage_20261027_111920.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169379987-IMG_20261024_140858.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1793169393980-file_00000000f1cc81fdb96bcd73a676e1fd.webp": {
+      "width": 1448,
+      "height": 1086
+    },
+    "/images/uploads/1793169398103-IMG_20261025_155044.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1793169407810-IMG_20261025_201609.webp": {
+      "width": 1650,
+      "height": 2200
+    },
+    "/images/uploads/1793169412416-IMG_20261025_174854.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1789450483469-IMG_20260212_115032_edit_332002128824339_521049213026221.webp": {
+      "width": 1649,
       "height": 2200
     },
     "/images/uploads/1789450368527-IMG_20260212_111412_edit_339427222656539_521049196895492.webp": {
@@ -1052,10 +1117,6 @@
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789450407585-IMG_20260212_115032_edit_332002128824339_521049213026221.webp": {
-      "width": 1649,
-      "height": 2200
-    },
     "/images/uploads/1789450412341-IMG_20260213_211857.webp": {
       "width": 2200,
       "height": 1650
@@ -1068,13 +1129,13 @@
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1789450483469-IMG_20260212_115032_edit_332002128824339_521049213026221.webp": {
-      "width": 1649,
-      "height": 2200
-    },
-    "/images/uploads/1789450742443-IMG_20240719_074348.webp": {
+    "/images/uploads/1789451168823-IMG_20240721_090129.webp": {
       "width": 2200,
       "height": 1650
+    },
+    "/images/uploads/1789450862555-IMG_20240721_191447.webp": {
+      "width": 1500,
+      "height": 2000
     },
     "/images/uploads/1789450748087-IMG_20240719_083619.webp": {
       "width": 2200,
@@ -1084,11 +1145,15 @@
       "width": 1650,
       "height": 2200
     },
+    "/images/uploads/1789450762142-IMG_20240719_111457.webp": {
+      "width": 2200,
+      "height": 1650
+    },
     "/images/uploads/1789450757177-IMG_20240719_110252.webp": {
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789450762142-IMG_20240719_111457.webp": {
+    "/images/uploads/1789450742443-IMG_20240719_074348.webp": {
       "width": 2200,
       "height": 1650
     },
@@ -1096,15 +1161,15 @@
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789450771102-IMG_20240719_120614.webp": {
-      "width": 2200,
-      "height": 1650
-    },
     "/images/uploads/1789450782479-IMG_20240720_204217.webp": {
       "width": 2200,
       "height": 1650
     },
     "/images/uploads/1789450797775-IMG_20240721_090912.webp": {
+      "width": 2200,
+      "height": 1650
+    },
+    "/images/uploads/1789450771102-IMG_20240719_120614.webp": {
       "width": 2200,
       "height": 1650
     },
@@ -1120,10 +1185,6 @@
       "width": 2133,
       "height": 1600
     },
-    "/images/uploads/1789450862555-IMG_20240721_191447.webp": {
-      "width": 1500,
-      "height": 2000
-    },
     "/images/uploads/1789450913916-IMG_20260822_083145.webp": {
       "width": 2038,
       "height": 2200
@@ -1136,15 +1197,11 @@
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1789451002320-IMG_20260822_150203.webp": {
+    "/images/uploads/1789451015743-IMG_20260822_132217.webp": {
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1789451008959-IMG_20260822_190843.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1789451015743-IMG_20260822_132217.webp": {
+    "/images/uploads/1789451029735-IMG_20260822_093720.webp": {
       "width": 2200,
       "height": 1650
     },
@@ -1152,11 +1209,11 @@
       "width": 1650,
       "height": 2200
     },
-    "/images/uploads/1789451029735-IMG_20260822_093720.webp": {
+    "/images/uploads/1789451040719-IMG_20260822_094847.webp": {
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1789451040719-IMG_20260822_094847.webp": {
+    "/images/uploads/1789451002320-IMG_20260822_150203.webp": {
       "width": 2200,
       "height": 1650
     },
@@ -1188,33 +1245,9 @@
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1789451168823-IMG_20240721_090129.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1789451601154-8.webp": {
-      "width": 2200,
-      "height": 1238
-    },
-    "/images/uploads/1789451777450-3.webp": {
-      "width": 2200,
-      "height": 1238
-    },
-    "/images/uploads/1789451783055-4.webp": {
-      "width": 2200,
-      "height": 1238
-    },
-    "/images/uploads/1789451786672-5.webp": {
-      "width": 2200,
-      "height": 1238
-    },
-    "/images/uploads/1789451848788-photo.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1789452000908-photo.webp": {
-      "width": 2200,
-      "height": 1650
+    "/images/uploads/1789451008959-IMG_20260822_190843.webp": {
+      "width": 1650,
+      "height": 2200
     },
     "/images/uploads/1791219379222-IMG_20261004_173057.webp": {
       "width": 2200,
@@ -1228,13 +1261,13 @@
       "width": 1448,
       "height": 1086
     },
-    "/images/uploads/1791219544045-IMG_20261002_155316_8929819503323.webp": {
-      "width": 2200,
-      "height": 1650
-    },
     "/images/uploads/1791219549241-IMG_20261002_175325.webp": {
       "width": 1650,
       "height": 2200
+    },
+    "/images/uploads/1791219583771-file_00000000d1b081fd9da0d07f86888415.webp": {
+      "width": 1086,
+      "height": 1448
     },
     "/images/uploads/1791219555124-IMG_20261002_172616_10559916729116.webp": {
       "width": 2200,
@@ -1252,6 +1285,10 @@
       "width": 2200,
       "height": 1650
     },
+    "/images/uploads/1791219598173-IMG_20261002_183802.webp": {
+      "width": 2200,
+      "height": 1650
+    },
     "/images/uploads/1791219575036-Collage_20261005_002903.webp": {
       "width": 1650,
       "height": 2200
@@ -1260,167 +1297,47 @@
       "width": 2160,
       "height": 1619
     },
-    "/images/uploads/1791219583771-file_00000000d1b081fd9da0d07f86888415.webp": {
-      "width": 1086,
-      "height": 1448
-    },
-    "/images/uploads/1791219589195-IMG_20261004_171414.webp": {
-      "width": 2200,
-      "height": 975
-    },
     "/images/uploads/1791219593514-IMG_20261004_123523.webp": {
       "width": 2200,
       "height": 975
-    },
-    "/images/uploads/1791219598173-IMG_20261002_183802.webp": {
-      "width": 2200,
-      "height": 1650
     },
     "/images/uploads/1791219602255-IMG_20261002_165419.webp": {
       "width": 1650,
       "height": 2200
     },
+    "/images/uploads/1791219589195-IMG_20261004_171414.webp": {
+      "width": 2200,
+      "height": 975
+    },
     "/images/uploads/1791219607745-IMG_20261002_151206.webp": {
       "width": 2200,
       "height": 1650
     },
-    "/images/uploads/1791219852716-IMG_20261002_155316_8929819503323.webp": {
+    "/images/beijing-print.svg": {
+      "width": 720,
+      "height": 880
+    },
+    "/images/uploads/1789220033282-photo.webp": {
       "width": 2200,
-      "height": 1650
+      "height": 1238
+    },
+    "/images/uploads/1789451601154-8.webp": {
+      "width": 2200,
+      "height": 1238
+    },
+    "/images/uploads/1789451777450-3.webp": {
+      "width": 2200,
+      "height": 1238
+    },
+    "/images/uploads/1789451783055-4.webp": {
+      "width": 2200,
+      "height": 1238
+    },
+    "/images/uploads/1789451786672-5.webp": {
+      "width": 2200,
+      "height": 1238
     },
     "/images/uploads/1792148105080-IMG_20240922_174041.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148570804-mmexport1754496296558.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1792148620435-IMG_20250805_164001.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148627237-IMG_20250720_211943.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148631249-retouch_2025062114351261.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148636500-retouch_2025060221070839.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148640834-IMG_20250613_143759.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148644917-IMG_20250621_130647.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148649166-retouch_2025041321292614.webp": {
-      "width": 1652,
-      "height": 2200
-    },
-    "/images/uploads/1792148654991-IMG_20211231_234238.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148659485-IMG_20220530_190838.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1792148665185-mmexport1729837226654.webp": {
-      "width": 2200,
-      "height": 1467
-    },
-    "/images/uploads/1793169066343-IMG_20261024_175214.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169363620-IMG_20261024_195843.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169367798-IMG_20261025_173832.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169371767-IMG_20261024_162052.webp": {
-      "width": 2200,
-      "height": 975
-    },
-    "/images/uploads/1793169375794-IMG_20261024_195940.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1793169379987-IMG_20261024_140858.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1793169393980-file_00000000f1cc81fdb96bcd73a676e1fd.webp": {
-      "width": 1448,
-      "height": 1086
-    },
-    "/images/uploads/1793169398103-IMG_20261025_155044.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1793169403066-IMG_20261024_163719.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1793169407810-IMG_20261025_201609.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169412416-IMG_20261025_174854.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1793169416865-file_00000000b1a081fdbb7f79325eee19b5.webp": {
-      "width": 1448,
-      "height": 1086
-    },
-    "/images/uploads/1793169421135-retouch_2026102708380793.webp": {
-      "width": 2200,
-      "height": 1650
-    },
-    "/images/uploads/1793169425713-IMG_20261027_110632.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169431254-IMG_20261026_142008.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169436888-file_000000005d5081f881eddf37bc04ca92.webp": {
-      "width": 1086,
-      "height": 1448
-    },
-    "/images/uploads/1793169441730-IMG_20261025_154014.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169446532-file_00000000ec4081fdba381bd29fc4632b.webp": {
-      "width": 1086,
-      "height": 1448
-    },
-    "/images/uploads/1793169451145-IMG_20261024_194719.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169455840-Collage_20261027_111920.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169460907-IMG_20261024_175214.webp": {
-      "width": 1650,
-      "height": 2200
-    },
-    "/images/uploads/1793169511841-IMG_20261026_165811.webp": {
       "width": 1650,
       "height": 2200
     }
